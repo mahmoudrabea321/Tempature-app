@@ -37,11 +37,11 @@ It displays the **current temperature** of cities around the world using a weath
    git clone https://github.com/mahmoudrabea321/world-temperature-app.git
    cd world-temperature-app
 ````
+2. ## 🚀 Live Demo
+🔗 [View on Vercel](https://tempature-app.vercel.app/)
 
-2. **Open the project**
 
-   * Open `index.html` in your browser. 🌍
-   * If you’re using an API key (like OpenWeatherMap), add it to your `script.js`.
+---
 
 3. **Example API Setup (OpenWeatherMap)**
 
@@ -80,4 +80,5 @@ You’re free to use, modify, and share it.
 ## ✨ Author
 
 Developed with ❤️ by [**Mahmoud Rabea Assaf**](https://github.com/mahmoudrabea321).
+
 

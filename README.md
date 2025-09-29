@@ -62,13 +62,7 @@ world-temperature-app/
 │-- README.md
 ```
 
----
 
-## 📸 Screenshots
-
-*Add screenshots of the app showing temperatures of different cities.*
-
----
 
 ## 📜 License
 
@@ -80,5 +74,6 @@ You’re free to use, modify, and share it.
 ## ✨ Author
 
 Developed with ❤️ by [**Mahmoud Rabea Assaf**](https://github.com/mahmoudrabea321).
+
 
 

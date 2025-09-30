@@ -1,11 +1,4 @@
-Ah, thanks for clarifying 🌍❄️🔥
-So your **4th project** is a **World Cities Temperature App (JavaScript)** — not just a converter.
 
-Here’s a polished **`README.md`** for that project:
-
----
-
-````markdown
 # 🌍 World Cities Temperature App
 
 A simple **Weather Application** built with JavaScript.  
@@ -74,6 +67,7 @@ You’re free to use, modify, and share it.
 ## ✨ Author
 
 Developed with ❤️ by [**Mahmoud Rabea Assaf**](https://github.com/mahmoudrabea321).
+
 
 
 
